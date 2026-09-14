@@ -13,13 +13,10 @@
   "author": "NZapp",
   "license": "ISC",
   "dependencies": {
-    "electron": ">=39.8.5"
+    "electron": "^44.3.0"
   },
   "devDependencies": {
-    "electron-packager": "^17.1.2",
-    "electron-winstaller": "^5.4.1"
-  },
-  "overrides": {
-    "undici": "~7.28.0"
+    "@electron/packager": "^20.3.0",
+    "electron-winstaller": "^5.4.4"
   }
 }
