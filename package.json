@@ -18,5 +18,10 @@
   "devDependencies": {
     "@electron/packager": "^20.3.0",
     "electron-winstaller": "^5.4.4"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "electron"
+    ]
   }
 }
